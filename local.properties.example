@@ -1,0 +1,8 @@
+## Salin file ini menjadi local.properties dan isi API key Anda.
+## JANGAN commit local.properties ke Git!
+##
+## Dapatkan API key gratis di: https://aistudio.google.com
+GEMINI_API_KEY=AIzaSy_GANTI_DENGAN_API_KEY_ANDA
+
+## (Opsional) OpenAI API key jika ingin menggunakan GPT
+# OPENAI_API_KEY=sk-proj-GANTI_DENGAN_API_KEY_ANDA
